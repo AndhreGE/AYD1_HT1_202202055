@@ -4,11 +4,11 @@ const express = require('express');
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// Endpoint para mostrar el nombre y la canción favorita
+// Endpoint para mostrar el nombre y el álbum favorito
 app.get('/api/favorito', (req, res) => {
     res.status(200).json({
         nombre: "Andhre González",
-        cancion: "512 - Mora y Jhayco"
+        album: "Primer Día de Clases"
     });
 });
 
