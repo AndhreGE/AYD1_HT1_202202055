@@ -1,6 +1,6 @@
 {
   "name": "ayd1_ht1_202202055",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "- Universidad: Universidad de San Carlos de Guatemala\r - Facultad: Ingeniería\r - Curso: Análisis y Diseño de Sistemas 1\r - Carnet: 202202055\r - Periodo: Escuela de Vacaciones - Diciembre 2026",
   "main": "index.js",
   "scripts": {
